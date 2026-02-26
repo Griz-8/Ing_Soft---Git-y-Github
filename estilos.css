@@ -1,0 +1,73 @@
+.contenedor{ 
+    /*flex-direction: row-reverse;
+    flex-direction:row;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    justify-content: space-between;*/
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    align-content: center;
+    height: 800px;
+    background-color: rgb(139, 139, 139);
+
+}
+.caja-1{
+    /*
+    flex-basis: 800px;
+    flex-grow:1;
+    flex-shrink: 1;
+    */
+    flex: 800px 1   1;
+
+    flex-shrink: 1;
+    width: 450px;
+    height:  150px; 
+    font-size: 85px;
+    color: aliceblue;   
+    background-color:  rgb(255, 0, 0);
+}
+.caja-2{
+    flex-shrink: 2;
+    width: 450px;
+    height:  150px; 
+    flex-grow:0;
+    font-size: 85px;
+    color: aliceblue;  
+    background-color:  rgb(204, 195, 25);
+}
+.caja-3{
+    width: 450px;
+    flex-grow:1;
+    height:  150px; 
+    font-size: 85px;
+    color: aliceblue;  
+    background-color:  rgb(25, 204, 52);
+}
+.caja-4{
+    width: 450px;
+    order: -1;
+    height:  150px;
+    flex-grow:0; 
+    font-size: 85px;
+    color: aliceblue;  
+    background-color:  rgb(224, 28, 133);
+}
+.caja-5{
+    width: 450px;
+    height:  150px; 
+    flex-grow:1;
+    font-size: 85px;
+    color: aliceblue;  
+    background-color:  rgb(115, 11, 122);
+}
+.caja-6{
+    width: 450px;
+    height:  150px; 
+    flex-grow:0;
+    font-size: 85px;
+    color: aliceblue;  
+    background-color:  rgb(11, 122, 105);
+}
